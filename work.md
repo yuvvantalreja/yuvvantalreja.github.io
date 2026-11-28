@@ -10,7 +10,7 @@ Some courses I've enjoyed
 - Data Structures and Algorithms
 
 Some of my research and OSS
-- Researching at CMU's Data Interaction Group, experimenting with different ways of visualizing the internal represeation of language models during post-training with RL
+- Researching at CMU's Data Interaction Group, detecting reward hacking in language models during RL from residual-stream activations alone, without relying on the model's outputs
 - Co-maintainer and contributor of the Vega Ecosystem
 - OSS Contributor to Apple Embedding Atlas
 - OSS Contributor to [...some inference serving framework...]

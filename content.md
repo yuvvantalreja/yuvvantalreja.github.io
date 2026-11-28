@@ -10,7 +10,7 @@ WORK:
 
 Computer Engineering and Machine Learning at Carnegie Mellon University
 Fellow @ Y Combinator
-Researching at CMU's Data Interaction Group, experimenting with different ways of visualizing the internal represeation of language models during post-training
+Researching at CMU's Data Interaction Group, detecting reward hacking in language models during RL from residual-stream activations alone, without relying on the model's outputs
 
 Some courses I've enjoyed
 - Deep Learning (PhD)
