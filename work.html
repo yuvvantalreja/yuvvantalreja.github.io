@@ -170,7 +170,7 @@
           <div class="deep-panel" id="panel-ivisor">
             <div class="deep-panel__inner">
               <div class="deep-panel__body">
-                <p>A Rust user-space kernel that runs untrusted Linux ARM64 binaries natively on macOS, without booting a Linux VM. Every syscall from the guest traps through Apple&rsquo;s Hypervisor.framework as a hardware VM-exit and is serviced entirely in user space, its own network stack, its own filesystem layer, handled through a separate sandboxed process.</p>
+                <p>Built a gVisor-style user-space kernel in C that runs untrusted Linux ARM64 binaries natively on macOS, without booting a Linux VM. Every syscall from the guest traps through Apple&rsquo;s Hypervisor.framework as a hardware VM-exit and is serviced entirely in user space, its own network stack, its own filesystem layer, handled through a separate sandboxed process.</p>
                 <div class="stats">
                   <div class="stat"><span class="stat__num" data-count="883" data-suffix="ns">0</span><span class="stat__label">per syscall</span></div>
                   <div class="stat"><span class="stat__num" data-count="3" data-suffix="ms">0</span><span class="stat__label">guest cold start</span></div>
